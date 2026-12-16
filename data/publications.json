@@ -2,7 +2,7 @@
  "updated": "2026-12-16",
  "counts": {
   "articles": 68,
-  "preprints": 3
+  "preprints": 2
  },
  "selected": [
   {
@@ -1900,30 +1900,6 @@
    "url": "",
    "oa_url": "",
    "arxiv": "",
-   "note": "",
-   "featured": false,
-   "selected": false,
-   "review": false,
-   "kind": "preprint"
-  },
-  {
-   "title": "Transit effects for non-linear index measurement in hot atomic vapors",
-   "authors": [
-    "Tangui Aladjidi",
-    "Murad Abuzarli",
-    "G. Brochier",
-    "Tom Bienaimé",
-    "Thomas Picot",
-    "Alberto Bramati",
-    "Quentin Glorieux"
-   ],
-   "journal": "arXiv",
-   "volume": "",
-   "pages": "",
-   "year": 2022,
-   "url": "https://doi.org/10.48550/arxiv.2202.05764",
-   "oa_url": "https://arxiv.org/pdf/2202.05764",
-   "arxiv": "2202.05764",
    "note": "",
    "featured": false,
    "selected": false,

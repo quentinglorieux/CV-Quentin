@@ -1,4 +1,5 @@
 {{ with site.Data.publications }}
+{{ $total := add .counts.articles .counts.preprints }}
 <div id="publications" class="section">
     <div class="section__heading">
         <h2 class="section__title">{{ i18n "publications" }}</h2>
@@ -22,7 +23,7 @@
             <summary>{{ i18n "pubAll" }} ({{ add .counts.articles .counts.preprints }})</summary>
             {{ with .preprints }}
             <h3 class="publications__group">{{ i18n "pubPreprintsTitle" }}</h3>
-            <ol class="publications__list">
+            <ol class="publications__list" reversed start="{{ $total }}">
                 {{ range . }}{{ partial "_pub_item.html" . }}{{ end }}
             </ol>
             {{ end }}
