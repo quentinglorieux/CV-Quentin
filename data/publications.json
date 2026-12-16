@@ -2,7 +2,7 @@
  "updated": "2026-12-16",
  "counts": {
   "articles": 68,
-  "preprints": 5
+  "preprints": 3
  },
  "selected": [
   {
@@ -1924,61 +1924,6 @@
    "url": "https://doi.org/10.48550/arxiv.2202.05764",
    "oa_url": "https://arxiv.org/pdf/2202.05764",
    "arxiv": "2202.05764",
-   "note": "",
-   "featured": false,
-   "selected": false,
-   "review": false,
-   "kind": "preprint"
-  },
-  {
-   "title": "Interplay between the Hawking effect and the quasi-normal modes of a one-dimensional sonic horizon in a polariton fluid",
-   "authors": [
-    "Malo Joly",
-    "Luca Giacomelli",
-    "Ferdinand Claude",
-    "E. Giacobino",
-    "Quentin Glorieux",
-    "Iacopo Carusotto",
-    "Alberto Bramati",
-    "Maxime J. Jacquet"
-   ],
-   "journal": "arXiv",
-   "volume": "",
-   "pages": "",
-   "year": 2021,
-   "url": "",
-   "oa_url": "http://arxiv.org/pdf/2110.14452.pdf",
-   "arxiv": "",
-   "note": "",
-   "featured": false,
-   "selected": false,
-   "review": false,
-   "kind": "preprint"
-  },
-  {
-   "title": "Nanophotonic approaches for integrated quantum photonics",
-   "authors": [
-    "Stefano Pierini",
-    "Mackrine Nahra",
-    "Maxime Joos",
-    "Muhammad H. Muhammad",
-    "V. Agafonov",
-    "Emmanuel P. Lhuillier",
-    "Fabien Geoffray",
-    "Valery A. Davydov",
-    "Quentin Glorieux",
-    "E. Giacobino",
-    "Sylvain Blaize",
-    "Alberto Bramati",
-    "Christophe Couteau"
-   ],
-   "journal": "HAL",
-   "volume": "",
-   "pages": "",
-   "year": 2019,
-   "url": "https://doi.org/10.48550/arxiv.1909.10343",
-   "oa_url": "https://arxiv.org/pdf/1909.10343",
-   "arxiv": "1909.10343",
    "note": "",
    "featured": false,
    "selected": false,
