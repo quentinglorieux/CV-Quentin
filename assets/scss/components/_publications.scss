@@ -84,6 +84,11 @@
         i { margin-right: 0.4rem; }
     }
 
+    &__all &__list {
+        column-count: 1;
+        max-width: 60rem;
+    }
+
     &__all > summary {
         cursor: pointer;
         color: $color-primary;
