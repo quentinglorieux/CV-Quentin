@@ -15,7 +15,7 @@
             <a class="publications__button" href="/publications.bib" download><i class="fas fa-book"></i> {{ i18n "pubExportBibtex" }}</a>
         </p>
         <h3 class="publications__group">{{ i18n "pubSelected" }}</h3>
-        <ol class="publications__list">
+        <ol class="publications__list publications__list--cards">
             {{ range .selected }}{{ partial "_pub_item.html" . }}{{ end }}
         </ol>
         <details class="publications__all">
