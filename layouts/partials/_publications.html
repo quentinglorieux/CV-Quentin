@@ -1,0 +1,37 @@
+{{ with site.Data.publications }}
+<div id="publications" class="section">
+    <div class="section__heading">
+        <h2 class="section__title">{{ i18n "publications" }}</h2>
+    </div>
+    <div class="section__content">
+        <p class="publications__summary">
+            {{ .counts.articles }} {{ i18n "pubArticles" }}{{ if .counts.preprints }}, {{ .counts.preprints }} {{ i18n "pubPreprints" }}{{ end }} ·
+            <a href="https://scholar.google.com/citations?user=c4Y1-REAAAAJ" target="_blank" rel="noopener">Google Scholar</a> ·
+            <a href="https://orcid.org/0000-0003-0903-0233" target="_blank" rel="noopener">ORCID</a> ·
+            <a href="https://arxiv.org/a/glorieux_q_1.html" target="_blank" rel="noopener">arXiv</a>
+        </p>
+        <p class="publications__export">
+            <a class="publications__button" href="/publications.tex" download><i class="fas fa-file-code"></i> {{ i18n "pubExportLatex" }}</a>
+            <a class="publications__button" href="/publications.bib" download><i class="fas fa-book"></i> {{ i18n "pubExportBibtex" }}</a>
+        </p>
+        <h3 class="publications__group">{{ i18n "pubSelected" }}</h3>
+        <ol class="publications__list">
+            {{ range .selected }}{{ partial "_pub_item.html" . }}{{ end }}
+        </ol>
+        <details class="publications__all">
+            <summary>{{ i18n "pubAll" }} ({{ add .counts.articles .counts.preprints }})</summary>
+            {{ with .preprints }}
+            <h3 class="publications__group">{{ i18n "pubPreprintsTitle" }}</h3>
+            <ol class="publications__list">
+                {{ range . }}{{ partial "_pub_item.html" . }}{{ end }}
+            </ol>
+            {{ end }}
+            <h3 class="publications__group">{{ i18n "pubArticlesTitle" }}</h3>
+            <ol class="publications__list" reversed>
+                {{ range .articles }}{{ partial "_pub_item.html" . }}{{ end }}
+            </ol>
+        </details>
+        <p class="publications__updated">{{ i18n "pubUpdated" }} {{ .updated }}</p>
+    </div>
+</div>
+{{ end }}

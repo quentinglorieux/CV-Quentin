@@ -21,3 +21,33 @@ other = "Diplomas"
 
 [interests]
 other = "Interests"
+
+[publications]
+other = "Publications"
+
+[pubArticles]
+other = "peer-reviewed papers"
+
+[pubPreprints]
+other = "preprints"
+
+[pubSelected]
+other = "Selected publications"
+
+[pubAll]
+other = "Full list"
+
+[pubPreprintsTitle]
+other = "Pending manuscripts"
+
+[pubArticlesTitle]
+other = "Peer-reviewed journal papers"
+
+[pubUpdated]
+other = "Updated from OpenAlex on"
+
+[pubExportLatex]
+other = "Export to LaTeX"
+
+[pubExportBibtex]
+other = "Export to BibTeX"

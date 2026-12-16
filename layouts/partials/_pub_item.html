@@ -1,0 +1,17 @@
+<li class="publications__item">
+    <a class="publications__title" href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>
+    <div class="publications__authors">
+        {{- $n := len .authors -}}
+        {{- range $i, $a := first 10 .authors -}}
+            {{- if $i }}, {{ end -}}
+            {{- if in $a "Glorieux" }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end -}}
+        {{- end -}}
+        {{- if gt $n 10 }}, et al.{{ end -}}
+    </div>
+    <div class="publications__ref">
+        <em>{{ .journal }}</em>{{ with .volume }} <strong>{{ . }}</strong>{{ end }}{{ with .pages }}, {{ . }}{{ end }} ({{ .year }})
+        {{- with .note }} <span class="publications__note">{{ . }}</span>{{ end -}}
+        {{- if .arxiv }} · <a href="https://arxiv.org/abs/{{ .arxiv }}" target="_blank" rel="noopener">arXiv</a>{{ end -}}
+        {{- with .oa_url }} · <a href="{{ . }}" target="_blank" rel="noopener">open access</a>{{ end -}}
+    </div>
+</li>

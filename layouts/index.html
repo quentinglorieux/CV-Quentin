@@ -6,6 +6,7 @@
     {{ partial "head.html" . }}
 <body>
     <div class="content">
+        <div class="content__top">
         {{ if .Site.Params.swapColumns }}
         <div class="content__left content__swapped__left">
         {{ else }}
@@ -28,6 +29,10 @@
             {{ partial "_languages.html" $data }}
             {{ partial "_diplomas.html" $data }}
             {{ partial "_interests.html" $data }}
+        </div>
+        </div>
+        <div class="content__full">
+            {{ partial "_publications.html" $data }}
         </div>
     </div>
 </body>

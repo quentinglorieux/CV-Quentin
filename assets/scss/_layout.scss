@@ -2,6 +2,17 @@
     position: absolute;
     overflow: hidden;
 
+    &__top {
+        position: relative;
+        overflow: hidden;
+    }
+
+    &__full {
+        clear: both;
+        padding: 3rem 4rem 5rem;
+        border-top: 1px solid darken($color-light, 8%);
+    }
+
     &__left {
         float: left;
         width: $width-left-col;
@@ -10,7 +21,7 @@
 
         @media screen {
             &::after {
-                content: '2023 - Quentin Glorieux - Laboratoire Kastler Brossel - Sorbonne Université - CNRS - ENS - Paris';
+                content: '2026 - Quentin Glorieux - Laboratoire Kastler Brossel - Sorbonne Université - CNRS - ENS - Paris';
                 height: 4rem;
                 width: 100%;
                 position: absolute;

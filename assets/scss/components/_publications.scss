@@ -1,0 +1,97 @@
+.publications {
+    &__summary,
+    &__updated {
+        color: $color-secondary;
+        font-size: 1.2rem;
+        a { color: $color-primary; text-decoration: none; }
+    }
+
+    &__updated { margin-top: 1rem; }
+
+    &__group {
+        color: $color-dark;
+        text-transform: uppercase;
+        font-size: 1.3rem;
+        margin: 1.5rem 0 0.5rem;
+    }
+
+    &__list {
+        padding-left: 2.5rem;
+        margin: 0;
+        column-count: 2;
+        column-gap: 4rem;
+
+        @media screen and (max-width: 60rem) {
+            column-count: 1;
+        }
+    }
+
+    &__item {
+        break-inside: avoid;
+        margin-bottom: 1rem;
+        color: $color-dark;
+        @include avoid-break;
+    }
+
+    &__title {
+        color: darken($color-dark, 15%);
+        font-size: 1.4rem;
+        font-weight: 700;
+        text-decoration: none;
+        &:hover { color: $color-primary; }
+    }
+
+    &__authors strong {
+        font-weight: 700;
+        color: darken($color-dark, 25%);
+    }
+
+    &__authors,
+    &__ref {
+        font-size: 1.2rem;
+        line-height: 1.5;
+    }
+
+    &__ref {
+        color: $color-primary;
+        a { color: $color-primary; }
+    }
+
+    &__note {
+        display: inline-block;
+        font-size: 1rem;
+        padding: 0 0.5rem;
+        border-radius: 3px;
+        background-color: $color-icon-background;
+        color: $color-icon-primary;
+    }
+
+    &__export {
+        margin: 0.5rem 0 1rem;
+    }
+
+    &__button {
+        display: inline-block;
+        margin-right: 0.8rem;
+        padding: 0.4rem 1.2rem;
+        font-size: 1.2rem;
+        border-radius: 3px;
+        background-color: $color-icon-background;
+        color: $color-icon-primary;
+        text-decoration: none;
+        transition: opacity 0.2s;
+        &:hover { opacity: 0.85; }
+        i { margin-right: 0.4rem; }
+    }
+
+    &__all > summary {
+        cursor: pointer;
+        color: $color-primary;
+        font-weight: 600;
+        margin-top: 1rem;
+    }
+
+    @media print {
+        &__all, &__export { display: none; }
+    }
+}

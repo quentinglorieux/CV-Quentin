@@ -21,3 +21,33 @@ other = "Diplômes"
 
 [interests]
 other = "Intérêts"
+
+[publications]
+other = "Publications"
+
+[pubArticles]
+other = "articles à comité de lecture"
+
+[pubPreprints]
+other = "préprints"
+
+[pubSelected]
+other = "Publications choisies"
+
+[pubAll]
+other = "Liste complète"
+
+[pubPreprintsTitle]
+other = "Manuscrits soumis"
+
+[pubArticlesTitle]
+other = "Articles dans des revues à comité de lecture"
+
+[pubUpdated]
+other = "Mis à jour depuis OpenAlex le"
+
+[pubExportLatex]
+other = "Exporter en LaTeX"
+
+[pubExportBibtex]
+other = "Exporter en BibTeX"
