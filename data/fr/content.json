@@ -30,7 +30,7 @@
             "Positions": [
                 {
                     "Title": "Professeur des universités au LKB",
-                    "Date": "Sept 2013 - Présent",
+                    "Date": "2024 - Présent",
                     "Details": [
                         "Responsable de l'équipe Fluides Quantiques de Lumière au Laboratoire Kastler Brossel (LKB)",
                         "Porteur de l'ERC Consolidator MistiQ-Light (2023-2028)",
@@ -42,6 +42,17 @@
                         "Gaz quantiques",
                         "Optique quantique",
                         "Fluides de lumière",
+                        "Nanophotonique"
+                    ]
+                },
+                {
+                    "Title": "Maître de conférences au LKB",
+                    "Date": "Sept 2013 - 2024",
+                    "Details": [
+                        "Création de l'équipe Fluides Quantiques de Lumière au LKB (prix Emergences de la Ville de Paris, 2014)"
+                    ],
+                    "Badges": [
+                        "Optique quantique",
                         "Nanophotonique"
                     ]
                 }

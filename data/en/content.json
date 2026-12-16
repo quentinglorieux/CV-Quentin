@@ -30,7 +30,7 @@
             "Positions": [
                 {
                     "Title": "Full Professor of Physics at LKB",
-                    "Date": "Sept 2013 - Present",
+                    "Date": "2024 - Present",
                     "Details": [
                         "Group leader of the Quantum Fluids of Light team at the Kastler Brossel Laboratory (LKB)",
                         "PI of the ERC Consolidator Grant MistiQ-Light (2023-2028)",
@@ -42,6 +42,17 @@
                         "Quantum gases",
                         "Quantum Optics",
                         "Fluids of light",
+                        "Nanophotonics"
+                    ]
+                },
+                {
+                    "Title": "Associate Professor at LKB",
+                    "Date": "Sept 2013 - 2024",
+                    "Details": [
+                        "Started the Quantum Fluids of Light team at LKB (Paris \"Emergences\" young scientist award, 2014)"
+                    ],
+                    "Badges": [
+                        "Quantum Optics",
                         "Nanophotonics"
                     ]
                 }
